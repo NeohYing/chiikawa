@@ -1,0 +1,89 @@
+body {
+    font-family: "Poppins", "Comic Sans MS", sans-serif;
+    background-color: #fffafc;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* title */
+
+.title h1 {
+    color: #ff5c8d;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #ffd6e7;
+    padding: 10px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover {
+    color: #ff5c8d;
+    transform: scale(1.1);
+}
+
+/* Content */
+.content {
+  max-width: 700px;
+  margin: 20px auto;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.content ul {
+    list-style: none;
+}
+
+.content a {
+    color: #f3cfe3;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.content a:hover {
+    color: #ff5c8d;
+    transform: scale(1.05);
+}
+
+/* Posts */
+.post {
+  border-bottom: 1px solid #f3cfe3;
+  padding: 15px 0;
+}
+
+.post img {
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.post img:hover {
+    transform: scale(1.05);
+}
+
+h1 {
+  color: #ff5c8d;
+}
+
+h2 {
+  color: #ff85a1;
+}
+
+/* Footer */
+footer {
+  background-color: #ffe6ef;
+  padding: 10px;
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 30px;
+}
